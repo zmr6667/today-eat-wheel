@@ -1,11 +1,12 @@
-﻿# 今天吃什么？· 今日吃啥
+# 今天吃什么？· 今日吃啥
 
 一个给“午饭吃什么”选择困难症用的食物转盘：点中间的「转」，停下后弹出今日饭签。
 
 - 默认 10 家：螺狮粉 · 杨国福 · 罗记自选快餐 · 方便面 · 糖水铺 · 馄饨 · 云吞 · 塔斯汀 · 甘草水果 · 初心饭堂
 - 单文件页面：字体、样式、脚本、三张奶蛙图、4 秒奶蛙原声、11 张随机表情包全部内联，不依赖外部网络
 - 7 套每日主题、转盘音效、饭搭子互动、结果饭签、复制、换菜 2–12 家、本地存储、键盘可达、reduced-motion
-- 本仓库通过 GitHub Pages 发布；`index.html` 即整站
+- **在线地址**：<https://zmr6667.github.io/today-eat-wheel/>（GitHub Pages，2026-12-15 上线，不依赖本机或临时隧道）
+- 本仓库通过 GitHub Pages 发布；`index.html` 即整站（单文件 439,318 bytes，更新时替换它并 push 到 `main` 即可，1–2 分钟生效）
 - 字体 ZCOOL KuaiLe 的 OFL 许可见 `OFL-ZCOOLKuaiLe.txt`
 
-详细说明、素材来源与验收记录见本地项目的 `README.md` / `DESIGN.md`。
+详细说明、素材来源与验收记录见本地项目 `today-eat-wheel_web_20261214` 的 `README.md` / `DESIGN.md`。
